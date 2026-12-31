@@ -1,10 +1,10 @@
 module github.com/getsyncer/syncer-core
 
-go 1.20
+go 1.21
 
 require (
 	github.com/Masterminds/sprig/v3 v3.2.3
-	github.com/andreyvit/diff v0.0.0-20170406064948-c7f18ee00883
+	github.com/andreyvit/diff v0.8.1
 	github.com/cresta/zapctx v0.0.3
 	github.com/getsyncer/public-sync-modules v1.32.1
 	github.com/go-git/go-billy/v5 v5.5.0
@@ -36,7 +36,7 @@ require (
 	github.com/mitchellh/reflectwalk v1.0.2 // indirect
 	github.com/pjbgf/sha1cd v0.3.0 // indirect
 	github.com/pmezard/go-difflib v1.0.0 // indirect
-	github.com/sergi/go-diff v1.3.1 // indirect
+	github.com/sergi/go-diff v1.4.5 // indirect
 	github.com/shopspring/decimal v1.3.1 // indirect
 	github.com/skeema/knownhosts v1.2.1 // indirect
 	github.com/spf13/cast v1.5.1 // indirect
